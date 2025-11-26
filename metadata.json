@@ -1,0 +1,5 @@
+{
+  "name": "Katsina Health Sentinel",
+  "description": "A comprehensive disease outbreak prediction and surveillance dashboard for Katsina State, Nigeria. Visualizes epidemiological data, runs ML forecasting models (RF, LSTM, ARIMA), and provides AI-driven insights.",
+  "requestFramePermissions": []
+}
